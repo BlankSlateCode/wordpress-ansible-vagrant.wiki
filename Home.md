@@ -4,4 +4,4 @@ At the moment this is just the example output that I get from a fresh installati
 
 See the [command output page][1]
 
-[1]: http://xxx
+[1]: ../Example-output
